@@ -1,0 +1,129 @@
+.formik-form-page {
+    min-height: 100vh;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 35px 16px;
+    background: #f5f6f8;
+}
+
+.formik-form-card {
+    width: 820px;
+    max-width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-top: 4px solid #3155a6;
+    border-radius: 5px;
+    padding: 28px 30px;
+    background: #fff;
+}
+
+.formik-form-card h1 {
+    margin: 8px 0 22px;
+    color: #26374a;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.formik-back-button {
+    border: none;
+    padding: 6px 0;
+    background: none;
+    color: #3155a6;
+    cursor: pointer;
+    font: inherit;
+    font-size: 14px;
+}
+
+.formik-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.formik-field {
+    width: 48%;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.formik-field-full {
+    width: 100%;
+}
+
+.formik-field label {
+    color: #444;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.formik-field input,
+.formik-field select {
+    width: 100%;
+    height: 40px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 0 10px;
+    background: #fff;
+    color: #333;
+}
+
+.formik-error {
+    min-height: 15px;
+    color: #b42318;
+    font-size: 12px;
+}
+
+.formik-submit-button,
+.formik-reset-button {
+    height: 40px;
+    border-radius: 4px;
+    padding: 0 16px;
+    cursor: pointer;
+    font: inherit;
+    font-size: 13px;
+}
+
+.formik-submit-button {
+    border: 1px solid #3155a6;
+    background: #3155a6;
+    color: #fff;
+}
+
+.formik-reset-button {
+    border: 1px solid #ccc;
+    background: #fff;
+    color: #333;
+}
+
+.formik-message {
+    margin: 0 0 16px;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.formik-message.success {
+    border: 1px solid #badcc7;
+    background: #effaf3;
+    color: #287a45;
+}
+
+.formik-message.error {
+    border: 1px solid #e8bcbc;
+    background: #fff3f3;
+    color: #a52b2b;
+}
+
+@media (max-width: 640px) {
+    .formik-form-card {
+        padding: 22px 16px;
+    }
+
+    .formik-field {
+        width: 100%;
+    }
+}

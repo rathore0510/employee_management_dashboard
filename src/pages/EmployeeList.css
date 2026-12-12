@@ -1,0 +1,168 @@
+:root {
+    --primary: #3155a6;
+    --text: #333;
+    --gray: #666;
+    --border: #ddd;
+    --background: #f5f6f8;
+}
+
+.employee-page {
+    min-height: 100vh;
+    padding: 25px 35px;
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.employee-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.employee-header h1 {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 600;
+    color: #26374a;
+}
+
+.employee-header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.employee-header-actions a {
+    text-decoration: none;
+}
+
+.employee-page button {
+    padding: 9px 15px;
+    background: var(--primary);
+    color: white;
+    border: 1px solid var(--primary);
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.employee-header .formik-link-button {
+    background: #3155a6;
+}
+
+.search-bar-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.search-input {
+    width: 300px;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border: 1px solid var(--border);
+}
+
+.employee-table {
+    width: 100%;
+    min-width: 980px;
+    border-collapse: collapse;
+}
+
+.employee-table th,
+.employee-table td {
+    padding: 11px 12px;
+    border-bottom: 1px solid #e5e5e5;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.employee-table thead tr:first-child {
+    background: #edf1f6;
+}
+
+.employee-table th {
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.employee-table td {
+    color: #444;
+    font-size: 13px;
+}
+
+.employee-table th button {
+    padding: 3px 0;
+    background: none;
+    border: none;
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.employee-table input,
+.employee-table select {
+    width: 100%;
+    min-width: 75px;
+    padding: 7px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 12px;
+    box-sizing: border-box;
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.pagination span {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+.employee-page p {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .employee-page {
+        padding: 18px 12px;
+    }
+
+    .employee-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .search-bar-container {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .search-input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .pagination {
+        justify-content: center;
+    }
+}
